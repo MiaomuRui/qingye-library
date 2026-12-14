@@ -1,0 +1,40 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "tin_101", email = "2837798419@qq.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiomysql>=0.2.0",
+    "alembic>=1.20.1",
+    "fastapi>=0.110.0",
+    "passlib[bcrypt]>=1.7.4",
+    "pydantic>=2.6.0",
+    "pydantic-settings>=2.2.1",
+    "pymysql>=1.2.3",
+    "python-jose[cryptography]>=3.3.0",
+    "python-multipart>=0.0.9",
+    "sqlalchemy[asyncio]>=2.0.28",
+    "uvicorn[standard]>=0.29.0",
+]
+
+[project.scripts]
+backend = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test*.py"]
+pythonpath = ["."]

@@ -1,0 +1,13 @@
+# Local MySQL data
+/data/mysql/
+/.vscode/
+
+# 本机配置、登录资料和运行日志
+.env
+.env.*
+!.env.example
+.local/
+*.log
+*.pem
+*.key
+*.pfx
